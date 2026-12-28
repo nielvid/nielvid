@@ -17,7 +17,7 @@
 
 - 💬 Ask me about **Nodejs, Golang or Python**
 
-- 📫 How to reach me **godsonesq@gmail.com**
+- 📫 How to reach me **info@techops.name.ng**
 
 - 📄 Know about my experiences [https://www.linkedin.com/in/instanceofGod/](https://www.linkedin.com/in/instanceofGod/)
 
