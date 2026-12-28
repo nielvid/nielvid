@@ -25,11 +25,11 @@
 
 ### Blogs posts
 <!-- BLOG-POST-LIST:START -->
+- [Kubernetes Administration: hands-on learning guide for understanding and administering Kubernetes.](https://dev.to/instanceofgod/kubernetes-administration-hands-on-learning-guide-for-understanding-and-administering-kubernetes-gi5)
 - [How to Deploy a Remote MCP Server with FastMCP, Caddy and HTTPS](https://dev.to/instanceofgod/how-to-deploy-a-remote-mcp-server-with-fastmcp-caddy-and-https-28n5)
 - [TLS and mTLS for Infra Services: A Production Deep Dive for Solo Devs and Small Startups](https://dev.to/instanceofgod/tls-and-mtls-for-infra-services-a-production-deep-dive-for-solo-devs-and-small-startups-2j0g)
 - [DevOps Sandbox Platform: the Engineering Design Document:](https://dev.to/instanceofgod/engineering-design-document-devops-sandbox-platform-4lg3)
 - [SwiftDeploy: Building a Self-Writing Infrastructure Tool with OPA Policy Gates and Prometheus Observability](https://dev.to/instanceofgod/swiftdeploy-building-a-self-writing-infrastructure-tool-with-opa-policy-gates-and-prometheus-2g84)
-- [Real-Time DDoS Detection Engine](https://dev.to/instanceofgod/how-i-built-a-real-time-ddos-detection-engine-from-scratch-3183)
 <!-- BLOG-POST-LIST:END -->
 
 <h3 align="left">Connect with me:</h3>
